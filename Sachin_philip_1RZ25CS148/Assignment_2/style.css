@@ -1,0 +1,102 @@
+/* 🌈 Body styling */
+body {
+    background: linear-gradient(135deg, #fb8ee7, #a18cd1);
+    font-family: Arial, sans-serif;
+    text-align: center;
+    margin: 0;
+    padding: 0;
+}
+
+/* 📦 Main container feel */
+section, form {
+    background: white;
+    width: 350px;
+    margin: 20px auto;
+    padding: 20px;
+    border-radius: 15px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+}
+
+/* 🖼 Image styling */
+img {
+    border-radius: 50%;
+    margin-bottom: 10px;
+    transition: transform 0.3s ease;
+}
+
+img:hover {
+    transform: scale(1.1);
+}
+
+/* 📝 Input box */
+input[type="text"] {
+    width: 70%;
+    padding: 10px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    outline: none;
+    transition: 0.3s;
+}
+
+input[type="text"]:focus {
+    border-color: #a18cd1;
+    box-shadow: 0 0 5px #a18cd1;
+}
+
+/* ➕ Add button */
+button {
+    padding: 10px 15px;
+    border: none;
+    border-radius: 8px;
+    background: #6a11cb;
+    color: white;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #2575fc;
+    transform: scale(1.05);
+}
+
+/* 📋 Task list */
+ul {
+    list-style: none;
+    padding: 0;
+}
+
+/* 📌 Each task */
+li {
+    background: #f3f3f3;
+    margin: 10px 0;
+    padding: 10px;
+    border-radius: 10px;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    transition: 0.3s;
+}
+
+/* ✨ Hover effect on task */
+li:hover {
+    background: #e0d4ff;
+    transform: scale(1.02);
+}
+
+/* ❌ Delete button special */
+li button {
+    background: red;
+    padding: 5px 10px;
+}
+
+li button:hover {
+    background: darkred;
+}
+
+/* ✔ Checkbox spacing */
+li input[type="checkbox"] {
+    margin-right: 10px;
+    transform: scale(1.2);
+}
