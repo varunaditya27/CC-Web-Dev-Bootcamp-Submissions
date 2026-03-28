@@ -1,0 +1,55 @@
+body{
+    background-image:url("bg.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    
+    font-family: Arial, sans-serif;
+    
+    text-align: center;
+}
+header{
+    background-color: #4b0082;
+    color: white;
+    padding: 20px;
+}
+.avatar{
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    margin-top: 20px;
+}
+button{
+    background-color: #4b0082;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    margin-top: 20px;
+    cursor: pointer;
+    width: 120px;
+    height:45px;
+    font-size:16px;
+    margin-left: 10px;
+}
+li{
+    list-style-type: none;
+    background:white;
+    margin: 10px 0;
+    padding:10px;
+    width:300px;
+    display: flex;
+    justify-content:space-between;
+}
+.delete-btn{
+    background-color: red;
+    color: white;
+    border: none;
+    padding: 5px 10px;
+    cursor: pointer;
+}
+#taskInput{
+    padding: 10px;
+    width: 600px;
+    height:40px;
+    font-size: 16px;
+}
